@@ -22,3 +22,4 @@ def bfs(node):
 print("Breadth first search")
 bfs('5')
 print("HI")
+print("HI")
