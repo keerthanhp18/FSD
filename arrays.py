@@ -1,3 +1,4 @@
+
 import time
 import sys
 Start=time.time()
@@ -11,4 +12,4 @@ print(stu[-1])
 print(stu.pop())
 end=time.time()
 print("Required time in mili sec= ", end-Start)
-print("Required size in bytes= ", sys.getsizeof(stu))
+
