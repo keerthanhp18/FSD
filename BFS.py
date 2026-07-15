@@ -21,3 +21,4 @@ def bfs(node):
                 queue.append(neighbour)
 print("Breadth first search")
 bfs('5')
+print("HI")
